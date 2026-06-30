@@ -1,0 +1,12 @@
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\bin\Debug\Delhivery.Console.exe.config
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\bin\Debug\Delhivery.Console.exe
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\bin\Debug\Delhivery.Console.pdb
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\bin\Debug\Delhivery.Data.dll
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\bin\Debug\Delhivery.Models.dll
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\bin\Debug\Delhivery.Data.pdb
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\bin\Debug\Delhivery.Models.pdb
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\obj\Debug\DelhiveryConsole.csproj.AssemblyReference.cache
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\obj\Debug\DelhiveryConsole.csproj.CoreCompileInputs.cache
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\obj\Debug\Delhiver.3A5E5E03.Up2Date
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\obj\Debug\Delhivery.Console.exe
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Console\obj\Debug\Delhivery.Console.pdb

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delhivery Shipment Intelligence Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="logo">
+            DELHIVERY
+        </div>
+
+        <div class="title">
+            Shipment Intelligence Platform
+        </div>
+    </header>
+
+
+
+    <!-- ================= LOADING ================= -->
+
+    <div id="loading">
+        Loading...
+    </div>
+
+
+
+    <!-- ================= NOTIFICATION ================= -->
+
+    <div id="notification"></div>
+
+
+
+    <!-- ================= STATS ================= -->
+
+    <section class="stats">
+
+        <div class="card">
+            <h3>Booked</h3>
+            <p id="bookedCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>In Transit</h3>
+            <p id="transitCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Out For Delivery</h3>
+            <p id="ofdCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Delivered</h3>
+            <p id="deliveredCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>RTO</h3>
+            <p id="rtoCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total</h3>
+            <p id="totalCount">0</p>
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= BOOK SHIPMENT ================= -->
+
+    <section class="panel">
+
+        <h2>Book Shipment</h2>
+
+        <form id="shipmentForm">
+
+            <div class="form-row">
+
+                <input
+                    type="text"
+                    id="awb"
+                    placeholder="AWB Number"
+                    required>
+
+                <input
+                    type="text"
+                    id="sender"
+                    placeholder="Sender Name"
+                    required>
+
+            </div>
+
+            <div class="form-row">
+
+                <input
+                    type="text"
+                    id="receiver"
+                    placeholder="Receiver Name"
+                    required>
+
+                <input
+                    type="text"
+                    id="origin"
+                    placeholder="Origin"
+                    required>
+
+            </div>
+
+            <div class="form-row">
+
+                <input
+                    type="text"
+                    id="destination"
+                    placeholder="Destination"
+                    required>
+
+                <input
+                    type="number"
+                    id="weight"
+                    placeholder="Weight (Kg)"
+                    required>
+
+            </div>
+
+            <button type="submit">
+                Book Shipment
+            </button>
+
+        </form>
+
+    </section>
+
+
+
+    <!-- ================= TRACK SHIPMENT ================= -->
+
+    <section class="panel">
+
+        <h2>Track Shipment</h2>
+
+        <div class="track">
+
+            <input
+                type="text"
+                id="searchAwb"
+                placeholder="Enter AWB Number">
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+        <div id="searchResult">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FILTER ================= -->
+
+    <section class="panel">
+
+        <div class="filter">
+
+            <label>
+                Filter By Status
+            </label>
+
+            <select id="filterStatus">
+
+                <option value="All">All</option>
+
+                <option value="Booked">
+                    Booked
+                </option>
+
+                <option value="In Transit">
+                    In Transit
+                </option>
+
+                <option value="Out for Delivery">
+                    Out for Delivery
+                </option>
+
+                <option value="Delivered">
+                    Delivered
+                </option>
+
+                <option value="RTO">
+                    RTO
+                </option>
+
+            </select>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= SHIPMENT TABLE ================= -->
+
+    <section class="panel">
+
+        <h2>Shipments</h2>
+
+        <table id="shipmentTable">
+
+            <thead>
+
+                <tr>
+
+                    <th>AWB</th>
+
+                    <th>Sender</th>
+
+                    <th>Receiver</th>
+
+                    <th>Route</th>
+
+                    <th>Weight</th>
+
+                    <th>Status</th>
+
+                    <th>Update</th>
+
+                    <th>Delete</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="shipmentBody">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>

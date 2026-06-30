@@ -1,0 +1,6 @@
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\bin\Debug\Delhivery.Models.dll
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\bin\Debug\Delhivery.Models.pdb
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\obj\Debug\Delhivery.Models.csproj.AssemblyReference.cache
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\obj\Debug\Delhivery.Models.csproj.CoreCompileInputs.cache
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\obj\Debug\Delhivery.Models.dll
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\obj\Debug\Delhivery.Models.pdb

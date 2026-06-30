@@ -1,0 +1,6 @@
+ShipmentId,AWBNumber,SenderName,ReceiverName,Origin,Destination,WeightKg,Status,BookedAt
+8,DEL123,SHIVA,Prakhash,Hyderabad,vijayawada,25,Out for Delivery,2026-06-27T16:06:10.423
+6,SS12345,shiva,Vidhya,Hyderabad,Nzb,200,Delivered,2026-06-26T15:58:12.61
+3,SS123,shiva,Vidhya,Hyderabad,Nzb,200,Delivered,2026-06-26T15:56:24.17
+2,AB123,prashanth,rushikesh,usa,india,200,Delivered,2026-06-26T14:49:00.62
+1,DE123,Shiva,Shanker,India,USA,100,Delivered,2026-06-26T14:08:27.233

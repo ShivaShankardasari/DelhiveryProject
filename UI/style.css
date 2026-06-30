@@ -1,0 +1,323 @@
+/* =======================
+   GENERAL
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    padding:20px;
+}
+
+
+/* =======================
+   HEADER
+========================== */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#111827;
+    color:white;
+    padding:20px;
+    border-radius:8px;
+    margin-bottom:25px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.title{
+    font-size:24px;
+}
+
+
+/* =======================
+   LOADING
+========================== */
+
+#loading{
+    display:none;
+    background:#ffeb3b;
+    padding:12px;
+    margin-bottom:20px;
+    text-align:center;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+
+/* =======================
+   NOTIFICATION
+========================== */
+
+#notification{
+    display:none;
+    padding:15px;
+    margin-bottom:20px;
+    text-align:center;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+
+/* =======================
+   STATS
+========================== */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.card{
+    background:white;
+    text-align:center;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:12px;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+    color:#0d6efd;
+}
+
+
+/* =======================
+   PANEL
+========================== */
+
+.panel{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    margin-bottom:25px;
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+.panel h2{
+    margin-bottom:20px;
+}
+
+
+/* =======================
+   FORM
+========================== */
+
+.form-row{
+    display:flex;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.form-row input{
+    flex:1;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:15px;
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+button:hover{
+    background:#0b5ed7;
+}
+
+
+/* =======================
+   TRACK
+========================== */
+
+.track{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.track input{
+    flex:1;
+}
+
+
+/* =======================
+   SEARCH RESULT
+========================== */
+
+#searchResult{
+    background:#f9f9f9;
+    border:1px solid #ddd;
+    border-radius:6px;
+    padding:15px;
+    line-height:30px;
+}
+
+
+/* =======================
+   FILTER
+========================== */
+
+.filter{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.filter label{
+    font-weight:bold;
+}
+
+
+/* =======================
+   TABLE
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#111827;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f8f8f8;
+}
+
+tr:hover{
+    background:#eef5ff;
+}
+
+
+/* =======================
+   STATUS BADGES
+========================== */
+
+.badge{
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.booked{
+    background:#0d6efd;
+}
+
+.transit{
+    background:#fd7e14;
+}
+
+.ofd{
+    background:#6f42c1;
+}
+
+.delivered{
+    background:#198754;
+}
+
+.rto{
+    background:#dc3545;
+}
+
+
+/* =======================
+   DELETE BUTTON
+========================== */
+
+.delete-btn{
+    background:#dc3545;
+}
+
+.delete-btn:hover{
+    background:#bb2d3b;
+}
+
+
+/* =======================
+   STATUS DROPDOWN
+========================== */
+
+.statusSelect{
+    padding:8px;
+}
+
+
+/* =======================
+   RESPONSIVE
+========================== */
+
+@media(max-width:1200px){
+
+.stats{
+    grid-template-columns:repeat(3,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.stats{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.form-row{
+    flex-direction:column;
+}
+
+.track{
+    flex-direction:column;
+}
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+}

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Delhivery.API/Delhivery.API.csproj" />
+  <Project Path="Delhivery.Console/DelhiveryConsole.csproj" Id="2499b8db-fb99-4ca2-824a-2db23c338790" />
+  <Project Path="Delhivery.Data/Delhivery.Data.csproj" Id="453acbaa-afd4-4f53-821c-3fb4620fc7df" />
+  <Project Path="Delhivery.Models/Delhivery.Models.csproj" Id="d6d3c802-9121-4d21-8059-ca6c00238861" />
+</Solution>

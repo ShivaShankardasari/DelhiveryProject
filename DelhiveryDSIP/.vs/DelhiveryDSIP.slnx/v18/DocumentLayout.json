@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\delhivery.data\\shipmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|solutionrelative:delhivery.data\\shipmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|c:\\users\\shiva.dasari\\onedrive - acuvate software private limited\\desktop\\c#\\june26\\delhiverydsip\\delhivery.data\\shipmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|solutionrelative:delhivery.data\\shipmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D3C802-9121-4D21-8059-CA6C00238861}|Delhivery.Models\\Delhivery.Models.csproj|C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\delhivery.models\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6D3C802-9121-4D21-8059-CA6C00238861}|Delhivery.Models\\Delhivery.Models.csproj|solutionrelative:delhivery.models\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4556DC52-EC04-EB06-AAF9-D0AEAC95BE97}|Delhivery.API\\Delhivery.API.csproj|c:\\users\\shiva.dasari\\onedrive - acuvate software private limited\\desktop\\c#\\june26\\delhiverydsip\\delhivery.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4556DC52-EC04-EB06-AAF9-D0AEAC95BE97}|Delhivery.API\\Delhivery.API.csproj|solutionrelative:delhivery.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2499B8DB-FB99-4CA2-824A-2DB23C338790}|Delhivery.Console\\DelhiveryConsole.csproj|C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\delhivery.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2499B8DB-FB99-4CA2-824A-2DB23C338790}|Delhivery.Console\\DelhiveryConsole.csproj|solutionrelative:delhivery.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4556DC52-EC04-EB06-AAF9-D0AEAC95BE97}|Delhivery.API\\Delhivery.API.csproj|c:\\users\\shiva.dasari\\onedrive - acuvate software private limited\\desktop\\c#\\june26\\delhiverydsip\\delhivery.api\\controllers\\shipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4556DC52-EC04-EB06-AAF9-D0AEAC95BE97}|Delhivery.API\\Delhivery.API.csproj|solutionrelative:delhivery.api\\controllers\\shipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\delhivery.data\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|solutionrelative:delhivery.data\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\delhivery.data\\shipmentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|solutionrelative:delhivery.data\\shipmentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D3C802-9121-4D21-8059-CA6C00238861}|Delhivery.Models\\Delhivery.Models.csproj|C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\delhivery.models\\shipmentstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6D3C802-9121-4D21-8059-CA6C00238861}|Delhivery.Models\\Delhivery.Models.csproj|solutionrelative:delhivery.models\\shipmentstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2499B8DB-FB99-4CA2-824A-2DB23C338790}|Delhivery.Console\\Delhivery.Console.csproj|C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\delhivery.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2499B8DB-FB99-4CA2-824A-2DB23C338790}|Delhivery.Console\\Delhivery.Console.csproj|solutionrelative:delhivery.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4556DC52-EC04-EB06-AAF9-D0AEAC95BE97}|Delhivery.API\\Delhivery.API.csproj|c:\\users\\shiva.dasari\\onedrive - acuvate software private limited\\desktop\\c#\\june26\\delhiverydsip\\delhivery.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4556DC52-EC04-EB06-AAF9-D0AEAC95BE97}|Delhivery.API\\Delhivery.API.csproj|solutionrelative:delhivery.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\delhivery.data\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{453ACBAA-AFD4-4F53-821C-3FB4620FC7DF}|Delhivery.Data\\Delhivery.Data.csproj|solutionrelative:delhivery.data\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4556DC52-EC04-EB06-AAF9-D0AEAC95BE97}|Delhivery.API\\Delhivery.API.csproj|c:\\users\\shiva.dasari\\onedrive - acuvate software private limited\\desktop\\c#\\june26\\delhiverydsip\\delhivery.api\\delhivery.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4556DC52-EC04-EB06-AAF9-D0AEAC95BE97}|Delhivery.API\\Delhivery.API.csproj|solutionrelative:delhivery.api\\delhivery.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShipmentService.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\ShipmentService.cs",
+              "RelativeDocumentMoniker": "Delhivery.Data\\ShipmentService.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\ShipmentService.cs",
+              "RelativeToolTip": "Delhivery.Data\\ShipmentService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwLAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:05:13.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Console\\Program.cs",
+              "RelativeDocumentMoniker": "Delhivery.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Console\\Program.cs",
+              "RelativeToolTip": "Delhivery.Console\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwJwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T03:46:04.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShipmentController.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.API\\Controllers\\ShipmentController.cs",
+              "RelativeDocumentMoniker": "Delhivery.API\\Controllers\\ShipmentController.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.API\\Controllers\\ShipmentController.cs",
+              "RelativeToolTip": "Delhivery.API\\Controllers\\ShipmentController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T09:05:07.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.API\\Program.cs",
+              "RelativeDocumentMoniker": "Delhivery.API\\Program.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.API\\Program.cs",
+              "RelativeToolTip": "Delhivery.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T09:09:05.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Models\\Shipment.cs",
+              "RelativeDocumentMoniker": "Delhivery.Models\\Shipment.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Models\\Shipment.cs",
+              "RelativeToolTip": "Delhivery.Models\\Shipment.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:04:04.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShipmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\ShipmentRepository.cs",
+              "RelativeDocumentMoniker": "Delhivery.Data\\ShipmentRepository.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\ShipmentRepository.cs",
+              "RelativeToolTip": "Delhivery.Data\\ShipmentRepository.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAmwKoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:23:58.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\DbHelper.cs",
+              "RelativeDocumentMoniker": "Delhivery.Data\\DbHelper.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\DbHelper.cs",
+              "RelativeToolTip": "Delhivery.Data\\DbHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:23:08.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShipmentNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\ShipmentNotFoundException.cs",
+              "RelativeDocumentMoniker": "Delhivery.Data\\ShipmentNotFoundException.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\ShipmentNotFoundException.cs",
+              "RelativeToolTip": "Delhivery.Data\\ShipmentNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:24:23.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShipmentStats.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Models\\ShipmentStats.cs",
+              "RelativeDocumentMoniker": "Delhivery.Models\\ShipmentStats.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Models\\ShipmentStats.cs",
+              "RelativeToolTip": "Delhivery.Models\\ShipmentStats.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T09:46:14.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Console\\Program.cs",
+              "RelativeDocumentMoniker": "Delhivery.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Console\\Program.cs",
+              "RelativeToolTip": "Delhivery.Console\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:06:12.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Delhivery.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.API\\appsettings.json",
+              "RelativeToolTip": "Delhivery.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-29T03:45:05.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delhivery.API.csproj",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.API\\Delhivery.API.csproj",
+              "RelativeDocumentMoniker": "Delhivery.API\\Delhivery.API.csproj",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.API\\Delhivery.API.csproj",
+              "RelativeToolTip": "Delhivery.API\\Delhivery.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-26T08:51:26.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Delhivery.Data\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\shiva.dasari\\OneDrive - Acuvate Software Private Limited\\Desktop\\C#\\June26\\DelhiveryDSIP\\Delhivery.Data\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Delhivery.Data\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:19:19.712Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
