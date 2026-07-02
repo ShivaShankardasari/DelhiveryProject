@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Delhivery.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da235968da4d86dc1007a000dc17072cdbf53481")]
 [assembly: System.Reflection.AssemblyProductAttribute("Delhivery.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Delhivery.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

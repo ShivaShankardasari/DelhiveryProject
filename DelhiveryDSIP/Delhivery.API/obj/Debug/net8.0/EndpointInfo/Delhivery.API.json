@@ -185,6 +185,15 @@
   "components": {
     "schemas": {
       "Shipment": {
+        "required": [
+          "awbNumber",
+          "destination",
+          "origin",
+          "receiverName",
+          "senderName",
+          "status",
+          "weightKg"
+        ],
         "type": "object",
         "properties": {
           "shipmentId": {
@@ -192,32 +201,33 @@
             "format": "int32"
           },
           "awbNumber": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "senderName": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "receiverName": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "origin": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "destination": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "weightKg": {
+            "minimum": 0.1,
             "type": "number",
             "format": "double"
           },
           "status": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "bookedAt": {
             "type": "string",

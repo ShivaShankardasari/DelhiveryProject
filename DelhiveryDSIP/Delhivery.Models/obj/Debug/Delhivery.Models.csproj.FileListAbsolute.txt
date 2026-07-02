@@ -4,3 +4,5 @@ C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\Jun
 C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\obj\Debug\Delhivery.Models.csproj.CoreCompileInputs.cache
 C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\obj\Debug\Delhivery.Models.dll
 C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\obj\Debug\Delhivery.Models.pdb
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\shiva.dasari\OneDrive - Acuvate Software Private Limited\Desktop\C#\June26\DelhiveryDSIP\Delhivery.Models\obj\Debug\Delhiver.D81D1D4F.Up2Date

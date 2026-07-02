@@ -45,9 +45,19 @@ namespace Delhivery.API.Controllers
             var result = _service.BookShipment(shipment);
 
             if (result.Contains("Successfully"))
-                return Ok(new { Message = result });
+            {
+                return Ok(new
+                {
+                    Success = true,
+                    Message = result
+                });
+            }
 
-            return BadRequest(result);
+            return BadRequest(new
+            {
+                Success = false,
+                Message = result
+            });
         }
 
         // ✅ UPDATE STATUS

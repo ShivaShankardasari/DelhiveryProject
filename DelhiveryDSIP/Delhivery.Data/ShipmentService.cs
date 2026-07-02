@@ -34,14 +34,32 @@ namespace Delhivery.Data
         // ✅ BOOK
         public string BookShipment(Shipment shipment)
         {
+            if (shipment == null)
+                return "Shipment details are required.";
+
             if (string.IsNullOrWhiteSpace(shipment.AWBNumber))
-                return "AWB Number cannot be empty.";
+                return "AWB Number is required.";
+
+            if (string.IsNullOrWhiteSpace(shipment.SenderName))
+                return "Sender Name is required.";
+
+            if (string.IsNullOrWhiteSpace(shipment.ReceiverName))
+                return "Receiver Name is required.";
+
+            if (string.IsNullOrWhiteSpace(shipment.Origin))
+                return "Origin is required.";
+
+            if (string.IsNullOrWhiteSpace(shipment.Destination))
+                return "Destination is required.";
+
+            if (string.IsNullOrWhiteSpace(shipment.Status))
+                return "Status is required.";
 
             if (!IsValidText(shipment.SenderName))
-                return "Sender name should contain only alphabets.";
+                return "Sender Name should contain only alphabets.";
 
             if (!IsValidText(shipment.ReceiverName))
-                return "Receiver name should contain only alphabets.";
+                return "Receiver Name should contain only alphabets.";
 
             if (!IsValidText(shipment.Origin))
                 return "Origin should contain only alphabets.";
@@ -55,7 +73,7 @@ namespace Delhivery.Data
             if (!validStatus.Contains(shipment.Status))
                 return "Invalid Status.";
 
-            // ✅ IN-MEMORY MODE
+            // AWB Duplicate Validation (Industry Standard)
             if (_useInMemory)
             {
                 if (shipments.Any(s => s.AWBNumber == shipment.AWBNumber))
@@ -67,8 +85,6 @@ namespace Delhivery.Data
                 shipments.Add(shipment);
                 return "Shipment Booked Successfully";
             }
-
-            // ✅ DATABASE MODE
             try
             {
                 _repo.Book(shipment);

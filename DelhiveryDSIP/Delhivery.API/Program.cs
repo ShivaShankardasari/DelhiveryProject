@@ -1,16 +1,25 @@
 using Delhivery.Data;
+using Microsoft.AspNetCore.Mvc;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services
 builder.Services.AddControllers();
+
 builder.Services.AddScoped<ShipmentRepository>();
 
 builder.Services.AddScoped<ShipmentService>(sp =>
     new ShipmentService(
         sp.GetRequiredService<ShipmentRepository>(),
-        false   // ✅ SET MODE HERE (false = DB, true = InMemory)
+        false   // false = SQL Server, true = InMemory
     ));
+
+// Disable automatic model validation response
+builder.Services.Configure<ApiBehaviorOptions>(options =>
+{
+    options.SuppressModelStateInvalidFilter = true;
+});
+
 // Enable CORS
 builder.Services.AddCors(options =>
 {
@@ -33,7 +42,6 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-// Use CORS (IMPORTANT: before MapControllers)
 app.UseCors("AllowAll");
 
 app.UseHttpsRedirection();
